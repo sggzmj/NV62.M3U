@@ -1,0 +1,530 @@
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/litiande03/epg@master/pl.xml.gz"
+# ===== 陕西移动单播全量源 NV62 =====
+# 来源: dbiptv.sn.chinamobile.com 全量扫描 3221225500-3221227200
+# 有流频道 262 条 (H264 236 / HEVC 26)，账号位通用 88888893
+# 频道名: 源仓库标注优先，GBK SDT 补充，4K 已按实测标注
+# 注意: 移动单播源，需在移动网络环境访问
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV4K" group-title="央视高清",CCTV4K
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226012/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-16 奥林匹克" tvg-name="CCTV16(4K)" group-title="央视高清",CCTV16(4K)
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226011/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV4K" group-title="央视高清",CCTV4K
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227140/index.m3u8
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" group-title="央视频道",CETV1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225753/index.m3u8
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" group-title="央视频道",CETV2
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225756/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="央视频道",CCTV5+
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225761/index.m3u8
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="央视频道",CCTV15
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225785/index.m3u8
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" group-title="央视频道",CCTV1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225804/index.m3u8
+#EXTINF:-1 tvg-id="CCTV1 4M1080HEVC" tvg-name="CCTV1 4M1080HEVC" group-title="央视频道",CCTV1 4M1080HEVC
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226010/index.m3u8
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="央视频道",CCTV7
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226192/index.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="央视频道",CCTV4
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226191/index.m3u8
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="央视频道",CCTV14
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226193/index.m3u8
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="央视频道",CCTV9
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226197/index.m3u8
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="央视频道",CCTV17
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226198/index.m3u8
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="央视频道",CCTV10
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226189/index.m3u8
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="央视频道",CCTV2
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226195/index.m3u8
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="央视频道",CCTV12
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226190/index.m3u8
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="央视频道",CCTV13
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226233/index.m3u8
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="央视频道",CCTV11
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226240/index.m3u8
+#EXTINF:-1 tvg-id="中国教育3" tvg-name="中国教育3" group-title="央视频道",中国教育3
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226226/index.m3u8
+#EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" group-title="央视频道",CETV4
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226225/index.m3u8
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="央视频道",CCTV6
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226393/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="央视频道",CCTV5
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226395/index.m3u8
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="央视频道",CCTV8
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226391/index.m3u8
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="央视频道",CCTV3
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226397/index.m3u8
+#EXTINF:-1 tvg-id="CCTV世界地理" tvg-name="CCTV世界地理" group-title="央视频道",CCTV世界地理
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226947/index.m3u8
+#EXTINF:-1 tvg-id="CCTV风云剧场" tvg-name="CCTV风云剧场" group-title="央视频道",CCTV风云剧场
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226950/index.m3u8
+#EXTINF:-1 tvg-id="CCTV风云音乐" tvg-name="CCTV风云音乐" group-title="央视频道",CCTV风云音乐
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226953/index.m3u8
+#EXTINF:-1 tvg-id="CCTV央视台球" tvg-name="CCTV央视台球" group-title="央视频道",CCTV央视台球
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226956/index.m3u8
+#EXTINF:-1 tvg-id="CCTV第一剧场" tvg-name="CCTV第一剧场" group-title="央视频道",CCTV第一剧场
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226959/index.m3u8
+#EXTINF:-1 tvg-id="CCTV女性时尚" tvg-name="CCTV女性时尚" group-title="央视频道",CCTV女性时尚
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226969/index.m3u8
+#EXTINF:-1 tvg-id="CCTV怀旧剧场" tvg-name="CCTV怀旧剧场" group-title="央视频道",CCTV怀旧剧场
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226972/index.m3u8
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="央视频道",CCTV16
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226921/index.m3u8
+#EXTINF:-1 tvg-id="CCTV兵器科技" tvg-name="CCTV兵器科技" group-title="央视频道",CCTV兵器科技
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226975/index.m3u8
+#EXTINF:-1 tvg-id="CCTV高尔夫网球" tvg-name="CCTV高尔夫网球" group-title="央视频道",CCTV高尔夫网球
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226978/index.m3u8
+#EXTINF:-1 tvg-id="CCTV央视文化精品" tvg-name="CCTV央视文化精品" group-title="央视频道",CCTV央视文化精品
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226981/index.m3u8
+#EXTINF:-1 tvg-id="CCTV风云足球" tvg-name="CCTV风云足球" group-title="央视频道",CCTV风云足球
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226984/index.m3u8
+#EXTINF:-1 tvg-id="CCTV电视指南" tvg-name="CCTV电视指南" group-title="央视频道",CCTV电视指南
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226987/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="央视频道",CCTV5+
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227110/index.m3u8
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" group-title="地方卫视高清",北京卫视4K
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227112/index.m3u8
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="卫视频道",河北卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225750/index.m3u8
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="卫视频道",云南卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225751/index.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225752/index.m3u8
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225747/index.m3u8
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225748/index.m3u8
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225754/index.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225760/index.m3u8
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="卫视频道",江西卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225764/index.m3u8
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="卫视频道",山西卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225763/index.m3u8
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="卫视频道",河南卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225767/index.m3u8
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="卫视频道",东南卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225766/index.m3u8
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="卫视频道",海南卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225769/index.m3u8
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="卫视频道",四川卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225768/index.m3u8
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225746/index.m3u8
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="卫视频道",山东卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225771/index.m3u8
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225772/index.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225773/index.m3u8
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225787/index.m3u8
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视频道",内蒙古卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225786/index.m3u8
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视频道",东方卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225789/index.m3u8
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="卫视频道",北京卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225790/index.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="卫视频道",广东卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225757/index.m3u8
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225791/index.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225793/index.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="卫视频道",天津卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225765/index.m3u8
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="卫视频道",北京卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225796/index.m3u8
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视频道",东方卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225797/index.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225798/index.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="卫视频道",广西卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225770/index.m3u8
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225800/index.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225801/index.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="卫视频道",广东卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225803/index.m3u8
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225802/index.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225788/index.m3u8
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225821/index.m3u8
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225799/index.m3u8
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="卫视频道",青海卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225794/index.m3u8
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="卫视频道",吉林卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225792/index.m3u8
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226032/index.m3u8
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226201/index.m3u8
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226202/index.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226206/index.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="卫视频道",天津卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226204/index.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226203/index.m3u8
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="卫视频道",山东卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226209/index.m3u8
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" group-title="卫视频道",兵团卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226214/index.m3u8
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" group-title="卫视频道",厦门卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226219/index.m3u8
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" group-title="卫视频道",延边卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226220/index.m3u8
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226212/index.m3u8
+#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" group-title="卫视频道",农林卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226229/index.m3u8
+#EXTINF:-1 tvg-id="青海安多卫视" tvg-name="青海安多卫视" group-title="卫视频道",青海安多卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226228/index.m3u8
+#EXTINF:-1 tvg-id="四川康巴卫视" tvg-name="四川康巴卫视" group-title="卫视频道",四川康巴卫视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226234/index.m3u8
+#EXTINF:-1 tvg-id="都市青春" tvg-name="都市青春" group-title="陕西省级",都市青春
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226358/index.m3u8
+#EXTINF:-1 tvg-id="陕西公共" tvg-name="陕西公共" group-title="陕西省级",陕西公共
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226361/index.m3u8
+#EXTINF:-1 tvg-id="体育休闲" tvg-name="体育休闲" group-title="陕西省级",体育休闲
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226363/index.m3u8
+#EXTINF:-1 tvg-id="陕西生活" tvg-name="陕西生活" group-title="陕西省级",陕西生活
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226359/index.m3u8
+#EXTINF:-1 tvg-id="西部电影" tvg-name="西部电影" group-title="陕西省级",西部电影
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226364/index.m3u8
+#EXTINF:-1 tvg-id="新闻资讯" tvg-name="新闻资讯" group-title="陕西省级",新闻资讯
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226357/index.m3u8
+#EXTINF:-1 tvg-id="西安新闻综合" tvg-name="西安新闻综合" group-title="陕西地方",西安新闻综合
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226366/index.m3u8
+#EXTINF:-1 tvg-id="咸阳综合" tvg-name="咸阳综合" group-title="陕西地方",咸阳综合
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226372/index.m3u8
+#EXTINF:-1 tvg-id="西安丝路频道" tvg-name="西安丝路频道" group-title="陕西地方",西安丝路频道
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226370/index.m3u8
+#EXTINF:-1 tvg-id="延安综合" tvg-name="延安综合" group-title="陕西地方",延安综合
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226374/index.m3u8
+#EXTINF:-1 tvg-id="商洛综合" tvg-name="商洛综合" group-title="陕西地方",商洛综合
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226378/index.m3u8
+#EXTINF:-1 tvg-id="榆林一套" tvg-name="榆林一套" group-title="陕西地方",榆林一套
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226377/index.m3u8
+#EXTINF:-1 tvg-id="西安都市频道" tvg-name="西安都市频道" group-title="陕西地方",西安都市频道
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226367/index.m3u8
+#EXTINF:-1 tvg-id="湖南金鹰卡通" tvg-name="湖南金鹰卡通" group-title="少儿动画",湖南金鹰卡通
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221225744/index.m3u8
+#EXTINF:-1 tvg-id="广东嘉佳卡通" tvg-name="广东嘉佳卡通" group-title="少儿动画",广东嘉佳卡通
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226227/index.m3u8
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" group-title="付费频道",金鹰纪实
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226351/index.m3u8
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" group-title="付费频道",CHC影迷电影
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226463/index.m3u8
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" group-title="付费频道",CHC动作电影
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226465/index.m3u8
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" group-title="付费频道",CHC家庭影院
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226462/index.m3u8
+#EXTINF:-1 tvg-id="留坝" tvg-name="留坝" group-title="默认分组",留坝
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226000/index.m3u8
+#EXTINF:-1 tvg-id="江苏好享购物" tvg-name="江苏好享购物" group-title="默认分组",江苏好享购物
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226018/index.m3u8
+#EXTINF:-1 tvg-id="略阳1" tvg-name="略阳1" group-title="默认分组",略阳1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226322/index.m3u8
+#EXTINF:-1 tvg-id="汉中1" tvg-name="汉中1" group-title="默认分组",汉中1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226331/index.m3u8
+#EXTINF:-1 tvg-id="信号测试1" tvg-name="信号测试1" group-title="默认分组",信号测试1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226337/index.m3u8
+#EXTINF:-1 tvg-id="信号测试2" tvg-name="信号测试2" group-title="默认分组",信号测试2
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226338/index.m3u8
+#EXTINF:-1 tvg-id="渭南" tvg-name="渭南" group-title="默认分组",渭南
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226376/index.m3u8
+#EXTINF:-1 tvg-id="延安公共" tvg-name="延安公共" group-title="默认分组",延安公共
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226375/index.m3u8
+#EXTINF:-1 tvg-id="西安教育" tvg-name="西安教育" group-title="默认分组",西安教育
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226371/index.m3u8
+#EXTINF:-1 tvg-id="宝鸡1" tvg-name="宝鸡1" group-title="默认分组",宝鸡1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226383/index.m3u8
+#EXTINF:-1 tvg-id="铜川2" tvg-name="铜川2" group-title="默认分组",铜川2
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226380/index.m3u8
+#EXTINF:-1 tvg-id="铜川1" tvg-name="铜川1" group-title="默认分组",铜川1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226379/index.m3u8
+#EXTINF:-1 tvg-id="安康" tvg-name="安康" group-title="默认分组",安康
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226385/index.m3u8
+#EXTINF:-1 tvg-id="西安影视" tvg-name="西安影视" group-title="默认分组",西安影视
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226369/index.m3u8
+#EXTINF:-1 tvg-id="宁强1" tvg-name="宁强1" group-title="默认分组",宁强1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226390/index.m3u8
+#EXTINF:-1 tvg-id="西乡" tvg-name="西乡" group-title="默认分组",西乡
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226556/index.m3u8
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" group-title="默认分组",凤凰资讯
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226546/index.m3u8
+#EXTINF:-1 tvg-id="佛坪" tvg-name="佛坪" group-title="默认分组",佛坪
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226454/index.m3u8
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="默认分组",凤凰中文
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226547/index.m3u8
+#EXTINF:-1 tvg-id="镇巴" tvg-name="镇巴" group-title="默认分组",镇巴
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226457/index.m3u8
+#EXTINF:-1 tvg-id="湖南快乐垂钓" tvg-name="湖南快乐垂钓" group-title="默认分组",湖南快乐垂钓
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226805/index.m3u8
+#EXTINF:-1 tvg-id="千阳" tvg-name="千阳" group-title="默认分组",千阳
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226945/index.m3u8
+#EXTINF:-1 tvg-id="洋县" tvg-name="洋县" group-title="默认分组",洋县
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226938/index.m3u8
+#EXTINF:-1 tvg-id="城固" tvg-name="城固" group-title="默认分组",城固
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226920/index.m3u8
+#EXTINF:-1 tvg-id="勉县综合" tvg-name="勉县综合" group-title="默认分组",勉县综合
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226952/index.m3u8
+#EXTINF:-1 tvg-id="南郑1" tvg-name="南郑1" group-title="默认分组",南郑1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226955/index.m3u8
+#EXTINF:-1 tvg-id="wuqi1" tvg-name="wuqi1" group-title="未识别频道",wuqi1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226967/index.m3u8
+#EXTINF:-1 tvg-id="danfeng1" tvg-name="danfeng1" group-title="未识别频道",danfeng1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226962/index.m3u8
+#EXTINF:-1 tvg-id="mizhi1" tvg-name="mizhi1" group-title="未识别频道",mizhi1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226964/index.m3u8
+#EXTINF:-1 tvg-id="shanyang1" tvg-name="shanyang1" group-title="未识别频道",shanyang1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226970/index.m3u8
+#EXTINF:-1 tvg-id="fuping1" tvg-name="fuping1" group-title="未识别频道",fuping1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226968/index.m3u8
+#EXTINF:-1 tvg-id="shiquan1" tvg-name="shiquan1" group-title="未识别频道",shiquan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226965/index.m3u8
+#EXTINF:-1 tvg-id="xingping1" tvg-name="xingping1" group-title="未识别频道",xingping1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226971/index.m3u8
+#EXTINF:-1 tvg-id="baihe1" tvg-name="baihe1" group-title="未识别频道",baihe1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226973/index.m3u8
+#EXTINF:-1 tvg-id="jingyang1" tvg-name="jingyang1" group-title="未识别频道",jingyang1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226979/index.m3u8
+#EXTINF:-1 tvg-id="pucheng1" tvg-name="pucheng1" group-title="未识别频道",pucheng1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226976/index.m3u8
+#EXTINF:-1 tvg-id="yijun1" tvg-name="yijun1" group-title="未识别频道",yijun1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226974/index.m3u8
+#EXTINF:-1 tvg-id="yaozhou1" tvg-name="yaozhou1" group-title="未识别频道",yaozhou1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226977/index.m3u8
+#EXTINF:-1 tvg-id="qishan1" tvg-name="qishan1" group-title="未识别频道",qishan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226982/index.m3u8
+#EXTINF:-1 tvg-id="wubao1" tvg-name="wubao1" group-title="未识别频道",wubao1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226983/index.m3u8
+#EXTINF:-1 tvg-id="changan1" tvg-name="changan1" group-title="未识别频道",changan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226985/index.m3u8
+#EXTINF:-1 tvg-id="zhidan1" tvg-name="zhidan1" group-title="未识别频道",zhidan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226989/index.m3u8
+#EXTINF:-1 tvg-id="jingbian1" tvg-name="jingbian1" group-title="未识别频道",jingbian1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226980/index.m3u8
+#EXTINF:-1 tvg-id="huangling1" tvg-name="huangling1" group-title="未识别频道",huangling1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226992/index.m3u8
+#EXTINF:-1 tvg-id="fugu1" tvg-name="fugu1" group-title="未识别频道",fugu1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226990/index.m3u8
+#EXTINF:-1 tvg-id="shenmu1" tvg-name="shenmu1" group-title="未识别频道",shenmu1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226993/index.m3u8
+#EXTINF:-1 tvg-id="shangnan1" tvg-name="shangnan1" group-title="未识别频道",shangnan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226986/index.m3u8
+#EXTINF:-1 tvg-id="zhouzhi1" tvg-name="zhouzhi1" group-title="未识别频道",zhouzhi1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226988/index.m3u8
+#EXTINF:-1 tvg-id="ningshan1" tvg-name="ningshan1" group-title="未识别频道",ningshan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226998/index.m3u8
+#EXTINF:-1 tvg-id="ziyang1HD" tvg-name="ziyang1HD" group-title="未识别频道",ziyang1HD
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227002/index.m3u8
+#EXTINF:-1 tvg-id="luochuan1" tvg-name="luochuan1" group-title="未识别频道",luochuan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226996/index.m3u8
+#EXTINF:-1 tvg-id="hanyin1" tvg-name="hanyin1" group-title="未识别频道",hanyin1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226995/index.m3u8
+#EXTINF:-1 tvg-id="dingbian1" tvg-name="dingbian1" group-title="未识别频道",dingbian1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226997/index.m3u8
+#EXTINF:-1 tvg-id="fufeng1" tvg-name="fufeng1" group-title="未识别频道",fufeng1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227005/index.m3u8
+#EXTINF:-1 tvg-id="luonan1" tvg-name="luonan1" group-title="未识别频道",luonan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226999/index.m3u8
+#EXTINF:-1 tvg-id="suide1" tvg-name="suide1" group-title="未识别频道",suide1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227000/index.m3u8
+#EXTINF:-1 tvg-id="qingjian1" tvg-name="qingjian1" group-title="未识别频道",qingjian1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227003/index.m3u8
+#EXTINF:-1 tvg-id="yuyang1" tvg-name="yuyang1" group-title="未识别频道",yuyang1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227017/index.m3u8
+#EXTINF:-1 tvg-id="chengcheng1" tvg-name="chengcheng1" group-title="未识别频道",chengcheng1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227007/index.m3u8
+#EXTINF:-1 tvg-id="yichuan1" tvg-name="yichuan1" group-title="未识别频道",yichuan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227019/index.m3u8
+#EXTINF:-1 tvg-id="huxian1" tvg-name="huxian1" group-title="未识别频道",huxian1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227008/index.m3u8
+#EXTINF:-1 tvg-id="tongguan1" tvg-name="tongguan1" group-title="未识别频道",tongguan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227010/index.m3u8
+#EXTINF:-1 tvg-id="lantian1" tvg-name="lantian1" group-title="未识别频道",lantian1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227011/index.m3u8
+#EXTINF:-1 tvg-id="fuxian1" tvg-name="fuxian1" group-title="未识别频道",fuxian1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227015/index.m3u8
+#EXTINF:-1 tvg-id="pingli1" tvg-name="pingli1" group-title="未识别频道",pingli1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227016/index.m3u8
+#EXTINF:-1 tvg-id="huanglong1" tvg-name="huanglong1" group-title="未识别频道",huanglong1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227029/index.m3u8
+#EXTINF:-1 tvg-id="dali1" tvg-name="dali1" group-title="未识别频道",dali1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227025/index.m3u8
+#EXTINF:-1 tvg-id="yanchang1" tvg-name="yanchang1" group-title="未识别频道",yanchang1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227021/index.m3u8
+#EXTINF:-1 tvg-id="zhenan1" tvg-name="zhenan1" group-title="未识别频道",zhenan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227022/index.m3u8
+#EXTINF:-1 tvg-id="yanliang1" tvg-name="yanliang1" group-title="未识别频道",yanliang1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227034/index.m3u8
+#EXTINF:-1 tvg-id="zhashui1" tvg-name="zhashui1" group-title="未识别频道",zhashui1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227026/index.m3u8
+#EXTINF:-1 tvg-id="huayin1" tvg-name="huayin1" group-title="未识别频道",huayin1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227028/index.m3u8
+#EXTINF:-1 tvg-id="zhenping1" tvg-name="zhenping1" group-title="未识别频道",zhenping1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227032/index.m3u8
+#EXTINF:-1 tvg-id="yongshou1" tvg-name="yongshou1" group-title="未识别频道",yongshou1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227040/index.m3u8
+#EXTINF:-1 tvg-id="gaoling1" tvg-name="gaoling1" group-title="未识别频道",gaoling1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227031/index.m3u8
+#EXTINF:-1 tvg-id="hengshan1" tvg-name="hengshan1" group-title="未识别频道",hengshan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227054/index.m3u8
+#EXTINF:-1 tvg-id="ganquan1" tvg-name="ganquan1" group-title="未识别频道",ganquan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227056/index.m3u8
+#EXTINF:-1 tvg-id="langao1" tvg-name="langao1" group-title="未识别频道",langao1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227057/index.m3u8
+#EXTINF:-1 tvg-id="wugong1" tvg-name="wugong1" group-title="未识别频道",wugong1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227043/index.m3u8
+#EXTINF:-1 tvg-id="baishui1" tvg-name="baishui1" group-title="未识别频道",baishui1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227051/index.m3u8
+#EXTINF:-1 tvg-id="频道7058" tvg-name="频道7058" group-title="未识别频道",频道7058
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227058/index.m3u8
+#EXTINF:-1 tvg-id="huazhou1" tvg-name="huazhou1" group-title="未识别频道",huazhou1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227050/index.m3u8
+#EXTINF:-1 tvg-id="heyang1" tvg-name="heyang1" group-title="未识别频道",heyang1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227053/index.m3u8
+#EXTINF:-1 tvg-id="zichang1" tvg-name="zichang1" group-title="未识别频道",zichang1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227061/index.m3u8
+#EXTINF:-1 tvg-id="频道7055" tvg-name="频道7055" group-title="未识别频道",频道7055
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227055/index.m3u8
+#EXTINF:-1 tvg-id="lintong1" tvg-name="lintong1" group-title="未识别频道",lintong1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227062/index.m3u8
+#EXTINF:-1 tvg-id="yanchuan1" tvg-name="yanchuan1" group-title="未识别频道",yanchuan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227064/index.m3u8
+#EXTINF:-1 tvg-id="jiaxian1" tvg-name="jiaxian1" group-title="未识别频道",jiaxian1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227059/index.m3u8
+#EXTINF:-1 tvg-id="meixian1" tvg-name="meixian1" group-title="未识别频道",meixian1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227069/index.m3u8
+#EXTINF:-1 tvg-id="频道7067" tvg-name="频道7067" group-title="未识别频道",频道7067
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227067/index.m3u8
+#EXTINF:-1 tvg-id="频道7070" tvg-name="频道7070" group-title="未识别频道",频道7070
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227070/index.m3u8
+#EXTINF:-1 tvg-id="liquan1" tvg-name="liquan1" group-title="未识别频道",liquan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227065/index.m3u8
+#EXTINF:-1 tvg-id="qianxian1" tvg-name="qianxian1" group-title="未识别频道",qianxian1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227066/index.m3u8
+#EXTINF:-1 tvg-id="liquan2" tvg-name="liquan2" group-title="未识别频道",liquan2
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227068/index.m3u8
+#EXTINF:-1 tvg-id="linyou1" tvg-name="linyou1" group-title="未识别频道",linyou1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227072/index.m3u8
+#EXTINF:-1 tvg-id="频道7073" tvg-name="频道7073" group-title="未识别频道",频道7073
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227073/index.m3u8
+#EXTINF:-1 tvg-id="yangling1" tvg-name="yangling1" group-title="未识别频道",yangling1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227063/index.m3u8
+#EXTINF:-1 tvg-id="频道7078" tvg-name="频道7078" group-title="未识别频道",频道7078
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227078/index.m3u8
+#EXTINF:-1 tvg-id="sanyuan1" tvg-name="sanyuan1" group-title="未识别频道",sanyuan1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227071/index.m3u8
+#EXTINF:-1 tvg-id="频道7084" tvg-name="频道7084" group-title="未识别频道",频道7084
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227084/index.m3u8
+#EXTINF:-1 tvg-id="taibai1" tvg-name="taibai1" group-title="未识别频道",taibai1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227083/index.m3u8
+#EXTINF:-1 tvg-id="changwu1" tvg-name="changwu1" group-title="未识别频道",changwu1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227074/index.m3u8
+#EXTINF:-1 tvg-id="chencang1" tvg-name="chencang1" group-title="未识别频道",chencang1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227086/index.m3u8
+#EXTINF:-1 tvg-id="xunyi1" tvg-name="xunyi1" group-title="未识别频道",xunyi1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227077/index.m3u8
+#EXTINF:-1 tvg-id="binzhou1" tvg-name="binzhou1" group-title="未识别频道",binzhou1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227087/index.m3u8
+#EXTINF:-1 tvg-id="chunhua1" tvg-name="chunhua1" group-title="未识别频道",chunhua1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227080/index.m3u8
+#EXTINF:-1 tvg-id="xunyang1" tvg-name="xunyang1" group-title="未识别频道",xunyang1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227090/index.m3u8
+#EXTINF:-1 tvg-id="陕西卫视 H." tvg-name="陕西卫视 H." group-title="未识别频道",陕西卫视 H.
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227091/index.m3u8
+#EXTINF:-1 tvg-id="频道7095" tvg-name="频道7095" group-title="未识别频道",频道7095
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227095/index.m3u8
+#EXTINF:-1 tvg-id="longxian1" tvg-name="longxian1" group-title="未识别频道",longxian1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227092/index.m3u8
+#EXTINF:-1 tvg-id="频道7096" tvg-name="频道7096" group-title="未识别频道",频道7096
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227096/index.m3u8
+#EXTINF:-1 tvg-id="频道7098" tvg-name="频道7098" group-title="未识别频道",频道7098
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227098/index.m3u8
+#EXTINF:-1 tvg-id="频道7093" tvg-name="频道7093" group-title="未识别频道",频道7093
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227093/index.m3u8
+#EXTINF:-1 tvg-id="频道7099" tvg-name="频道7099" group-title="未识别频道",频道7099
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227099/index.m3u8
+#EXTINF:-1 tvg-id="fengxian1" tvg-name="fengxian1" group-title="未识别频道",fengxian1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227089/index.m3u8
+#EXTINF:-1 tvg-id="频道7102" tvg-name="频道7102" group-title="未识别频道",频道7102
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227102/index.m3u8
+#EXTINF:-1 tvg-id="zizhou1" tvg-name="zizhou1" group-title="未识别频道",zizhou1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227104/index.m3u8
+#EXTINF:-1 tvg-id="陕西卫视 H." tvg-name="陕西卫视 H." group-title="未识别频道",陕西卫视 H.
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227111/index.m3u8
+#EXTINF:-1 tvg-id="hancheng1" tvg-name="hancheng1" group-title="未识别频道",hancheng1
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227107/index.m3u8
+#EXTINF:-1 tvg-id="频道7136" tvg-name="频道7136" group-title="未识别频道",频道7136
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227136/index.m3u8
+#EXTINF:-1 tvg-id="频道7115" tvg-name="频道7115" group-title="未识别频道",频道7115
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227115/index.m3u8
+#EXTINF:-1 tvg-id="频道7143" tvg-name="频道7143" group-title="未识别频道",频道7143
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227143/index.m3u8
+#EXTINF:-1 tvg-id="频道7145" tvg-name="频道7145" group-title="未识别频道",频道7145
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227145/index.m3u8
+#EXTINF:-1 tvg-id="频道7146" tvg-name="频道7146" group-title="未识别频道",频道7146
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227146/index.m3u8
+#EXTINF:-1 tvg-id="频道7147" tvg-name="频道7147" group-title="未识别频道",频道7147
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227147/index.m3u8
+#EXTINF:-1 tvg-id="频道7155" tvg-name="频道7155" group-title="未识别频道",频道7155
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227155/index.m3u8
+#EXTINF:-1 tvg-id="Service01" tvg-name="Service01" group-title="未识别频道",Service01
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227160/index.m3u8
+#EXTINF:-1 tvg-id="Service01" tvg-name="Service01" group-title="未识别频道",Service01
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227157/index.m3u8
+#EXTINF:-1 tvg-id="Service01" tvg-name="Service01" group-title="未识别频道",Service01
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227163/index.m3u8
+#EXTINF:-1 tvg-id="Service01" tvg-name="Service01" group-title="未识别频道",Service01
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227164/index.m3u8
+#EXTINF:-1 tvg-id="Service01" tvg-name="Service01" group-title="未识别频道",Service01
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227166/index.m3u8
+#EXTINF:-1 tvg-id="频道7168" tvg-name="频道7168" group-title="未识别频道",频道7168
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227168/index.m3u8
+#EXTINF:-1 tvg-id="频道7151" tvg-name="频道7151" group-title="未识别频道",频道7151
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227151/index.m3u8
+#EXTINF:-1 tvg-id="频道7154" tvg-name="频道7154" group-title="未识别频道",频道7154
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227154/index.m3u8
+#EXTINF:-1 tvg-id="Service01" tvg-name="Service01" group-title="未识别频道",Service01
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227167/index.m3u8
+#EXTINF:-1 tvg-id="陕西卫视 H." tvg-name="陕西卫视 H." group-title="未识别频道",陕西卫视 H.
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227125/index.m3u8
+#EXTINF:-1 tvg-id="频道7171" tvg-name="频道7171" group-title="未识别频道",频道7171
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227171/index.m3u8
+#EXTINF:-1 tvg-id="Service01" tvg-name="Service01" group-title="未识别频道",Service01
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227180/index.m3u8
+#EXTINF:-1 tvg-id="频道7174" tvg-name="频道7174" group-title="未识别频道",频道7174
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227174/index.m3u8
+#EXTINF:-1 tvg-id="频道7169" tvg-name="频道7169" group-title="未识别频道",频道7169
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227169/index.m3u8
+#EXTINF:-1 tvg-id="Service01" tvg-name="Service01" group-title="未识别频道",Service01
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227183/index.m3u8
+#EXTINF:-1 tvg-id="Service01" tvg-name="Service01" group-title="未识别频道",Service01
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227186/index.m3u8
+#EXTINF:-1 tvg-id="频道7179" tvg-name="频道7179" group-title="未识别频道",频道7179
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227179/index.m3u8
+#EXTINF:-1 tvg-id="频道7190" tvg-name="频道7190" group-title="未识别频道",频道7190
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227190/index.m3u8
+#EXTINF:-1 tvg-id="频道7182" tvg-name="频道7182" group-title="未识别频道",频道7182
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227182/index.m3u8
+#EXTINF:-1 tvg-id="Service01" tvg-name="Service01" group-title="未识别频道",Service01
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227170/index.m3u8
+#EXTINF:-1 tvg-id="频道7184" tvg-name="频道7184" group-title="未识别频道",频道7184
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227184/index.m3u8
+#EXTINF:-1 tvg-id="Service01" tvg-name="Service01" group-title="未识别频道",Service01
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227177/index.m3u8
+#EXTINF:-1 tvg-id="频道7187" tvg-name="频道7187" group-title="未识别频道",频道7187
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227187/index.m3u8
+#EXTINF:-1 tvg-id="频道7195" tvg-name="频道7195" group-title="未识别频道",频道7195
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227195/index.m3u8
+#EXTINF:-1 tvg-id="频道7198" tvg-name="频道7198" group-title="未识别频道",频道7198
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227198/index.m3u8
